@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Dolch",
+  "version": "1.0",
+  "description": "A dark Chrome theme based on the Dolch color scheme — muted, desaturated, and easy on the eyes.",
+  "icons": {
+    "16":  "images/icon16.png",
+    "48":  "images/icon48.png",
+    "128": "images/icon128.png"
+  },
+  "theme": {
+    "colors": {
+      "frame":                    [40,  40,  45],
+      "frame_inactive":           [32,  32,  37],
+      "frame_incognito":          [30,  30,  36],
+      "frame_incognito_inactive": [24,  24,  30],
+
+      "toolbar":                  [50,  50,  55],
+
+      "tab_text":                 [200, 200, 200],
+      "tab_background_text":      [130, 130, 135],
+
+      "bookmark_text":            [190, 190, 195],
+
+      "ntp_background":           [40,  40,  45],
+      "ntp_text":                 [200, 200, 200],
+      "ntp_link":                 [140, 156, 190],
+      "ntp_section":              [50,  50,  55],
+      "ntp_section_text":         [200, 200, 200],
+      "ntp_section_link":         [140, 190, 140],
+
+      "button_background":        [60,  60,  65]
+    },
+    "tints": {
+      "buttons":           [0, 0, 0.78],
+      "frame":             [-1, -1, -1],
+      "frame_inactive":    [-1, -1, -1],
+      "background_tab":    [-1, -1, 0.25]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_tiling":    "no-repeat",
+      "ntp_logo_alternate":       1
+    }
+  }
+}
